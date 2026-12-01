@@ -147,9 +147,8 @@ java RescuePlate
 
 This project is developed collaboratively by a team of three members.
 
-Member
-
-Assigned Classes
+Nabih Md. Faiyaz Islam
+ID: 252-115-027
 
 Member 1
 
@@ -157,8 +156,13 @@ RescuePlate, FoodItem, FreshFood
 
 Member 2
 
+Faijul Amin Ohi
+ID: 252-115-045
+
 PackagedFood, Inventory, ExpiryTracker
 
+Mahmudur Rahman
+ID: 252-115-026
 Member 3
 
 Donation, WasteReport
